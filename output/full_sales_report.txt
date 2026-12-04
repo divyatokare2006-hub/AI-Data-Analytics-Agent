@@ -1,0 +1,47 @@
+FULL SALES REPORT
+============================================================
+
+OVERVIEW
+------------------------------------------------------------
+Total Quantity Sold: 53 units
+Total Revenue: ₹477,500
+
+PRODUCT-WISE ANALYSIS
+------------------------------------------------------------
+Laptop: 6 units, ₹330,000
+Monitor: 9 units, ₹108,000
+Mouse: 25 units, ₹20,000
+Keyboard: 13 units, ₹19,500
+
+REGION-WISE ANALYSIS
+------------------------------------------------------------
+West: 25 units, ₹294,500
+North: 13 units, ₹87,000
+East: 4 units, ₹48,000
+South: 11 units, ₹48,000
+
+CATEGORY-WISE ANALYSIS
+------------------------------------------------------------
+Electronics: 15 units, ₹438,000
+Accessories: 38 units, ₹39,500
+
+MONTHLY REVENUE
+------------------------------------------------------------
+2026-01: ₹161,500
+2026-02: ₹127,000
+2026-03: ₹189,000
+
+KEY INSIGHTS
+------------------------------------------------------------
+Laptop generated the highest product revenue: ₹330,000
+Mouse sold the highest quantity: 25 units
+West was the best-performing region: ₹294,500
+Electronics generated the highest category revenue: ₹438,000
+2026-03 had the highest revenue: ₹189,000
+
+BUSINESS RECOMMENDATIONS
+------------------------------------------------------------
+Focus more on Laptop.
+Maintain strong sales activity in West.
+Continue supporting Electronics.
+Review lower-performing products and regions.
